@@ -1,0 +1,20 @@
+{
+  "name": "mesa",
+  "package": "mesa",
+  "version": "1.0.0",
+  "title": "مكتبة mesa — نمذجة الوكلاء متعددين للغة APL",
+  "description": "نمذجة الوكلاء متعددين. كلمات عربية للغة APL تلف حزمة mesa.",
+  "entry": "mesa_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mesa"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mesa"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mesa"
+}
